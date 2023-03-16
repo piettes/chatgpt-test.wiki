@@ -2,8 +2,7 @@
 > In another chat you recommended this: Carbon footprint tracking app: Create an app that tracks users' carbon footprints and provides tips on how to reduce their impact on the environment.
 Can you please create a flask prototype?
 
-<img width="1017" alt="starrt" src="https://user-images.githubusercontent.com/5419714/225616601-2c0a6b28-1c2e-41e5-80f8-ed06d8198528.png">
-
+<img width="641" alt="SS" src="https://user-images.githubusercontent.com/5419714/225617024-ffbfc113-543a-43e8-b950-e05398d2a7f8.png">
 
 > co you please write the "home.html" template for me?
 
