@@ -1,6 +1,7 @@
 >make a flask endpoint that returns an array of 6 points, each point having a random name, a random value, a short description and a long description. It should be compatible with char.js format
 
-`from flask import Flask, jsonify
+```
+from flask import Flask, jsonify
 import random
 
 app = Flask(__name__)
@@ -21,7 +22,8 @@ def get_points():
     return jsonify({'data': points})
 
 if __name__ == '__main__':
-    app.run(debug=True)`
+    app.run(debug=True)
+```
 
 
 >from those points, create an html list of card in bootstrap.
