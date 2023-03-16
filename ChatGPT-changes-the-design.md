@@ -1,4 +1,4 @@
-Welcome to the chatgpt-test wiki!
+
 <img width="1179" alt="Screenshot 2023-03-15 at 11 49 51" src="https://user-images.githubusercontent.com/5419714/225563570-c07ac15e-7767-4bd0-8893-d6c9891961da.png">
 
 <img width="1552" alt="Screenshot 2023-03-15 at 11 44 25" src="https://user-images.githubusercontent.com/5419714/225563551-c12990fe-3155-4caf-8a6c-50673f86c065.png">
