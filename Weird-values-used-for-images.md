@@ -126,3 +126,10 @@ fetch('/points')
 
 <img width="1198" alt="Screenshot 2023-03-15 at 16 20 32" src="https://user-images.githubusercontent.com/5419714/225563583-f025b855-7252-4229-be20-549c3f875ff2.png">
 <img width="932" alt="Screenshot 2023-03-15 at 16 20 58" src="https://user-images.githubusercontent.com/5419714/225563587-a2396555-3b4b-4df1-a619-8c95f8e5720a.png">
+
+
+
+>make the same as above but the card should be placed in a grid with 4 columns. The card images should have a dimension of 200*200
+
+>make the cards above clickable, being a link the details of the card
+
