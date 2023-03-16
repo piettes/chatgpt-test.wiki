@@ -26,8 +26,101 @@ if __name__ == '__main__':
 ```
 
 
+>write the javascript code to fetch those points and display them in a bar chart
+
+
+```javascript 
+
+// fetch the data from the Flask endpoint
+fetch('/points')
+  .then(response => response.json())
+  .then(data => {
+    // extract the labels and values from the data
+    const labels = data.data.map(point => point.label);
+    const values = data.data.map(point => point.value);
+    
+    // create the chart
+    const ctx = document.getElementById('myChart').getContext('2d');
+    const chart = new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: 'Values',
+          data: values,
+          backgroundColor: 'rgba(54, 162, 235, 0.5)',
+          borderColor: 'rgba(54, 162, 235, 1)',
+          borderWidth: 1
+        }]
+      },
+      options: {
+        scales: {
+          yAxes: [{
+            ticks: {
+              beginAtZero: true
+            }
+          }]
+        },
+        tooltips: {
+          callbacks: {
+            label: function(tooltipItem, data) {
+              const point = data.datasets[tooltipItem.datasetIndex].data[tooltipItem.index];
+              return data.datasets[tooltipItem.datasetIndex].label + ': ' + point + '\nShort description: ' + data.data[tooltipItem.index].short_desc + '\nLong description: ' + data.data[tooltipItem.index].long_desc;
+            }
+          }
+        }
+      }
+    });
+  })
+  .catch(error => {
+    console.error('Error fetching points:', error);
+  });
+
+
+```
+
+
 >from those points, create an html list of card in bootstrap.
 >each card should have as image the corresponding value of the point
+
+```javascript
+// fetch the data from the Flask endpoint
+fetch('/points')
+  .then(response => response.json())
+  .then(data => {
+    // create a list of cards
+    const cardsContainer = document.getElementById('cards-container');
+    data.data.forEach(point => {
+      const card = document.createElement('div');
+      card.classList.add('card', 'm-2');
+      
+      const cardImg = document.createElement('img');
+      cardImg.src = `https://via.placeholder.com/150x${point.value}/000000/FFFFFF/?text=${point.label}`;
+      cardImg.alt = point.label;
+      cardImg.classList.add('card-img-top');
+      
+      const cardBody = document.createElement('div');
+      cardBody.classList.add('card-body');
+      
+      const cardTitle = document.createElement('h5');
+      cardTitle.classList.add('card-title');
+      cardTitle.textContent = point.label;
+      
+      const cardText = document.createElement('p');
+      cardText.classList.add('card-text');
+      cardText.textContent = point.short_desc;
+      
+      cardBody.appendChild(cardTitle);
+      cardBody.appendChild(cardText);
+      card.appendChild(cardImg);
+      card.appendChild(cardBody);
+      cardsContainer.appendChild(card);
+    });
+  })
+  .catch(error => {
+    console.error('Error fetching points:', error);
+  });
+```
 
 
 
