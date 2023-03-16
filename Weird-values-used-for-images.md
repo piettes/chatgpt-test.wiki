@@ -1,6 +1,6 @@
 >make a flask endpoint that returns an array of 6 points, each point having a random name, a random value, a short description and a long description. It should be compatible with char.js format
 
-```
+```python
 from flask import Flask, jsonify
 import random
 
